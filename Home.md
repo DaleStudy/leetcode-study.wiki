@@ -5,3 +5,9 @@
 - [스터디 개요](스터디-개요)
 - [참여자 역할](참여자-역할)
 - [답안 제출 가이드](답안-제출-가이드)
+
+## 유용한 링크
+- 웹사이트: https://www.dalestudy.com/
+- GitHub 저장소: https://github.com/DaleStudy/leetcode-study/
+- Discord 채널: https://discord.com/channels/775115965964222492/1229860988170403901
+- 스터디 FAQ: https://github.com/DaleStudy/leetcode-study/discussions/54
