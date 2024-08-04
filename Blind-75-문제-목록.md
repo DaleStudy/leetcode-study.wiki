@@ -62,6 +62,8 @@
 - 위치: https://github.com/DaleStudy/leetcode-study/tree/main/linked-list-cycle
 
 ## Invert Binary Tree
+- 난이도: Easy
+- 분류: Tree
 - 문제: https://leetcode.com/problems/invert-binary-tree/
 - 풀이: https://www.algodale.com/problems/invert-binary-tree/
 - 위치: https://github.com/DaleStudy/leetcode-study/tree/main/invert-binary-tree
