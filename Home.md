@@ -7,13 +7,13 @@
 - [문제 풀이 가이드](문제-풀이-가이드)
 - [답안 제출 가이드](답안-제출-가이드)
 - [코드 리뷰 가이드](코드-리뷰-가이드)
-- [커뮤니케이션 가이드](커뮤니케이션-가이드)
 - [커뮤니티 활동](커뮤니티-활동)
 - ~[온라인 정기 모임](온라인-정기-모임)~
 
 ## 즐겨찾기
 
 - 웹사이트: https://www.dalestudy.com/
+- 리더보드(개발 중): https://leaderboard.dalestudy.com/
 - GitHub 저장소: https://github.com/DaleStudy/leetcode-study/
 - Discord 채널: https://discord.com/channels/775115965964222492/1229860988170403901
 - 스터디 FAQ: https://github.com/DaleStudy/leetcode-study/discussions/54
