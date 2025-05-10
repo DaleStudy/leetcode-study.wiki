@@ -13,7 +13,7 @@
 ## 즐겨찾기
 
 - 웹사이트: https://www.dalestudy.com/
-- 리더보드(개발 중): https://leaderboard.dalestudy.com/
+- 리더보드: https://leaderboard.dalestudy.com/
 - GitHub 저장소: https://github.com/DaleStudy/leetcode-study/
 - Discord 채널: https://discord.com/channels/775115965964222492/1229860988170403901
 - 스터디 FAQ: https://github.com/DaleStudy/leetcode-study/discussions/54
