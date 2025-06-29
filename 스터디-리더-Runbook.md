@@ -4,6 +4,8 @@
 - [x] 깃허브 프로젝트 생성: https://github.com/orgs/DaleStudy/projects/16
 - [ ] 디스코드 역할 생성
 - [ ] 모집 공지 (이전 기수 14주차)
+  - [x] 깃허브 디스커션: https://github.com/DaleStudy/leetcode-study/discussions/1599
+  - [ ] 링크드인 페이지
 
 ## 스터디 운영
 
